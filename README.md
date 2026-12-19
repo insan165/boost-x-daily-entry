@@ -9,7 +9,7 @@ Entry for make.fun's "Boost make.fun's newest posts on X" bounty
 
 Four quote posts from [@nathanmy5321](https://x.com/nathanmy5321), each
 quoting a different recent [@makefunai](https://x.com/makefunai) post,
-each carrying @makefunai and the play code `cbvr33hx`, with a like from
+each carrying @makefunai and the play code `makefun-pretzel-syrup-saddle`, with a like from
 the same account on every make.fun post answered.
 
 - `POSTS.json` names the four posts and the make.fun posts they answer.
