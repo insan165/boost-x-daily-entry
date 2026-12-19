@@ -1,6 +1,6 @@
 // Boost X entry: validates POSTS.json and copies it to the output folder.
 // Four quote posts from @nathanmy5321 boosting @makefunai, each carrying
-// the play code cbvr33hx and answering a different make.fun post that the
+// the play code makefun-pretzel-syrup-saddle and answering a different make.fun post that the
 // same account liked. POSTS.json holds just the four post addresses.
 import { copyFileSync, mkdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
